@@ -1,0 +1,83 @@
+@font-face {
+  font-family: Pretendard;
+  src: url("../assets/fonts/pretendard-variable.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 45 920;
+  font-display: swap;
+}
+
+:root {
+  --stars: #000;
+  --black: #000;
+  --white: #fff;
+  --bronze: #b57a3f;
+  --limit-orange: #c45418;
+  --title-gold: #aa5b0b;
+  --fw-number: 655;
+  --cut: #65492e;
+  --leaf: #f8f1e7;
+  --crease: rgb(110 74 35 / 22%);
+  --leaf-edge: rgb(121 83 46 / 10%);
+  --leaf-light: rgb(255 251 244 / 26%);
+  --stock: #f8f8f8;
+  --foil: #bd9d75;
+  --type: #151514;
+  --caption: #60605f;
+  --radius: 8px;
+  --contact-size: clamp(44px, 3.35vw, 54px);
+  --contact-text: clamp(14px, .99vw, 18px);
+  --cast: rgb(92 60 38 / 16%);
+  --kakao: #fee500;
+  --kakao-hover: #ffdc00;
+  --kakao-ink: #321b17;
+  --scroll-thumb: #aa927a;
+  --scroll-track: #f6f2ec;
+  --glass: rgb(255 253 249 / 51%);
+  --glass-lit: rgb(255 254 252 / 87%);
+  --glass-edge: rgb(255 255 255 / 95%);
+  --silk-shadow: rgb(106 73 36 / 15%);
+  --silk-light: rgb(114 78 44 / 7%);
+  --coffee: #402c23;
+  --espresso: #311f19;
+  --sand: #bda88b;
+  --fine: #c9b79d;
+  --trim: #ddc6a6;
+  --ambient: rgb(242 234 222 / 58%);
+  --glow: rgb(255 252 245 / 92%);
+  --brown-shadow: rgb(61 36 17 / 14%);
+  --reflection: rgb(255 237 206 / 27%);
+  --paper: #fbf9f6;
+  --hero-tint: #f2efeb;
+  --ink: #2e221c;
+  --logo: #39261c;
+  --text: #584b43;
+  --quiet: #695c50;
+  --accent: #795638;
+  --rule: #d9cfc3;
+  --cream: #fffcf6;
+  --veil: rgb(36 29 21 / 38%);
+  --sienna: #673719;
+  --wash: rgb(251 249 246 / 96%);
+  --shadow: rgb(51 38 24 / 12%);
+  --fw-light: 360;
+  --fw-normal: 414;
+  --fw-medium: 500;
+  --fw-bold: 585;
+  --serif: "Iowan Old Style", Baskerville, "Times New Roman", serif;
+  --side: clamp(25px, 7.5vw, 146px);
+  --span: 1296px;
+  --space: clamp(90px, 9vw, 158px);
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --bar-height: clamp(68px, 5.45vw, 104px);
+  --cap: calc(var(--bar-height) + var(--safe-top));
+  --ease: .4s cubic-bezier(.2,.6,.3,1);
+}
+
+@media (max-width: 960px) {
+  :root {
+    --side: clamp(23px, 6vw, 54px);
+    --space: clamp(80px, 12vw, 114px);
+    --bar-height: 64px;
+  }
+}
